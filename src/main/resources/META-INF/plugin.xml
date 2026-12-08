@@ -1,0 +1,49 @@
+<!-- Plugin configuration: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <id>top.nierqiaodov.steamwallpaper</id>
+
+    <name>Steam Wallpaper Engine</name>
+
+    <vendor url="https://github.com/elysia395/dsh-wallpaper-engine">Nierqiaodov</vendor>
+
+    <description><![CDATA[
+        把 Steam 创意工坊里的 <b>Wallpaper Engine</b> 壁纸搬进 JetBrains IDE，动态铺满整个窗口背景。<br>
+        视频壁纸由内置 FFmpeg 原生解码并 GPU 合成；场景壁纸直接解包 <b>scene.pkg</b> 提取内嵌视频与背景纹理；
+        图片壁纸读取项目目录里的真实大图。壁纸库、实时预览、透明度、暗色遮罩、填充方式、帧率都可以在插件里调。
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="SteamWallpaper"
+                    anchor="right"
+                    icon="/icons/wallpaper.svg"
+                    factoryClass="top.nierqiaodov.wallpaper.ui.WallpaperToolWindowFactory"/>
+
+        <applicationConfigurable parentId="tools"
+                                 id="top.nierqiaodov.steamwallpaper.settings"
+                                 displayName="Steam 壁纸"
+                                 instance="top.nierqiaodov.wallpaper.ui.WallpaperConfigurable"/>
+
+        <postStartupActivity implementation="top.nierqiaodov.wallpaper.WallpaperStartupActivity"/>
+
+        <notificationGroup id="Steam Wallpaper" displayType="BALLOON"/>
+    </extensions>
+
+    <actions>
+        <action id="SteamWallpaper.OpenLibrary"
+                class="top.nierqiaodov.wallpaper.action.OpenWallpaperLibraryAction"
+                text="Steam 壁纸库"
+                description="打开 Steam Wallpaper Engine 壁纸库">
+            <add-to-group group-id="ToolsMenu" anchor="first"/>
+        </action>
+
+        <action id="SteamWallpaper.Toggle"
+                class="top.nierqiaodov.wallpaper.action.ToggleWallpaperAction"
+                text="切换 Steam 壁纸背景"
+                description="启用或停用当前选中的 Steam 壁纸背景">
+            <add-to-group group-id="ToolsMenu" anchor="after" relative-to-action="SteamWallpaper.OpenLibrary"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="control alt shift W"/>
+        </action>
+    </actions>
+</idea-plugin>

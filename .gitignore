@@ -1,0 +1,19 @@
+# ---- Gradle / build outputs ----
+build/
+.gradle/
+.kotlin/
+.intellijPlatform/
+build-searchable.log
+out/
+
+# ---- IDE ----
+.idea/
+*.iml
+*.ipr
+*.iws
+.run/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
