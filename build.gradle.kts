@@ -47,12 +47,15 @@ intellijPlatform {
             url = "https://github.com/Nierqiaodov/WallpaperEBackgroung"
         }
         description = """
-            把 Steam 创意工坊里的 <b>Wallpaper Engine</b> 壁纸带进 JetBrains IDE，动态铺满整个窗口背景。<br>
-            视频壁纸由内置 FFmpeg 原生解码并 GPU 合成；场景壁纸直接解包 <b>scene.pkg</b> 提取内嵌视频与背景纹理；
-            图片壁纸读取项目目录里的真实大图。壁纸库、实时预览、透明度、暗色遮罩、填充方式、帧率都可以调。
+            Bring Steam Wallpaper Engine wallpapers into your JetBrains IDE, filling the whole window background.<br>
+            Video wallpapers are decoded natively by the bundled FFmpeg and composited on the GPU; scene wallpapers
+            unpack <b>scene.pkg</b> to extract embedded video and background textures; picture wallpapers use the
+            real images from the project folder. Includes a wallpaper library, live preview, opacity, dim, fill,
+            frame-rate controls and experimental image filters.
         """.trimIndent()
         changeNotes = """
-            1.0.0 首个版本：壁纸库、FFmpeg 视频解码、场景解包、GPU 合成背景、图像滤镜（实验性）。
+            1.0.0 First release: wallpaper library, FFmpeg video decoding, scene.pkg extraction,
+            GPU-composited background, and experimental image filters.
         """.trimIndent()
     }
 }
