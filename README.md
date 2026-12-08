@@ -3,7 +3,8 @@
 把 Steam 创意工坊里的 **Wallpaper Engine** 壁纸搬进 JetBrains IDE。壁纸动态铺满整个窗口，
 代码、工具窗口浮在壁纸之上；透明度、暗色遮罩、填充方式、帧率都可以调。
 
-参考实现：<https://github.com/elysia395/dsh-wallpaper-engine>
+> 注意：部分壁纸暂不受支持——应用类壁纸、依赖 Wallpaper Engine 完整渲染器的纯粒子 / 3D
+> 场景等无法完整还原，详见下方「已知限制」。
 
 ---
 

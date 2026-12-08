@@ -44,7 +44,7 @@ intellijPlatform {
         }
         vendor {
             name = "Nierqiaodov"
-            url = "https://github.com/elysia395/dsh-wallpaper-engine"
+            url = "https://github.com/Nierqiaodov/WallpaperEBackgroung"
         }
         description = """
             把 Steam 创意工坊里的 <b>Wallpaper Engine</b> 壁纸带进 JetBrains IDE，动态铺满整个窗口背景。<br>
